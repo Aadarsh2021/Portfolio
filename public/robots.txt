@@ -1,10 +1,24 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /private/
+Disallow: /api/
 
-# Specify the location of your sitemap
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /assets/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Host: https://aadarsh-portfolio-49ac6.web.app
 Sitemap: https://aadarsh-portfolio-49ac6.web.app/sitemap.xml
-
-# Crawl-delay for smaller bots
-Crawl-delay: 1

@@ -8,8 +8,13 @@ const config = {
   keywords: [
     "Aadarsh Thakur",
     "Aadarsh Thakur Portfolio",
+    "Aadarsh Thakur Software Engineer",
+    "Aadarsh Thakur Full Stack Developer",
     "Aadarsh Thakur IIT Patna",
+    "Aadarsh Thakur Ash-Tech",
+    "Aadarsh Thakur GL Bajaj",
     "Aadarsh Thakur Developer",
+    "Aadarsh2021",
     "Best Full Stack Developer",
     "Best Software Developer India",
     "Full Stack Developer Delhi",
